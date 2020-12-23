@@ -1,5 +1,7 @@
 # Emergency Health data
 
+Our objective is to improve the quality of Emergency health data in OpenStreetMap. With input from domain experts we will define user stories that describe the need for emergency care data. We will use a set structure for the user story definition. 
+
 ## Objectives
 
 1. Accurate emergency health facility data
@@ -7,7 +9,8 @@
 **'Definition of the scope, service provision capacities, laboratory capacities, and optimal catchment populations for emergency hospital care should be a priority.'** 
 - [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
 
-* [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
+[Maternal Mortality in Sierra Leone](https://vimeo.com/48075598)
+A short video that presents the challenge being faced as well as the personas we are thinking about.
 
 ## Open development
 Healthsites interprets Open development in a number of ways.
@@ -104,9 +107,8 @@ Electricity type | grid, generator, solar, other, none | Used to indicate the so
 > > * Quantitative PCR
 
 
+# Useful links
 
-
-## Persona
-
-Epidemiologist
+* [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
+* [Health Resources and Services Availability Monitoring System (HeRAMS)](https://www.who.int/initiatives/herams)
 
