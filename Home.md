@@ -9,9 +9,7 @@ Our objective is to improve the quality of Emergency health data in OpenStreetMa
 **'Definition of the scope, service provision capacities, laboratory capacities, and optimal catchment populations for emergency hospital care should be a priority.'** 
 - [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
 
-[Maternal Mortality in Sierra Leone](https://vimeo.com/48075598)
-
-A short video that presents the challenge being faced as well as the personas we are thinking about.
+[Maternal Mortality in Sierra Leone](https://vimeo.com/48075598) - A short video that presents the challenge being faced as well as the personas we are thinking about.
 
 ## Open development
 Healthsites interprets Open development in a number of ways.
