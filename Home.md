@@ -4,7 +4,7 @@ Our objective is to improve the quality of Emergency health data in OpenStreetMa
 
 ## Objectives
 
-1. Accurate emergency health facility data
+* Accurate emergency health facility data
 
 **'Definition of the scope, service provision capacities, laboratory capacities, and optimal catchment populations for emergency hospital care should be a priority.'** 
 - [Access to emergency hospital care provided by the public sector in sub-Saharan Africa in 2015: a geocoded inventory and spatial analysis](https://www.thelancet.com/journals/langlo/article/PIIS2214-109X(17)30488-6/fulltext)
