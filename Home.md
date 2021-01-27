@@ -23,6 +23,8 @@ Presentations
 * [Building baseline health facility data with healthsites.io and OpenStreetMap (Slide deck)](https://docs.google.com/presentation/d/1SzLQb8BQItQ3TdmSSopHtrp72rF94yqA44_OTfNyHbI/edit?usp=sharing)
 * [Building baseline health facility data with healthsites.io and OpenStreetMap (Youtube) ](https://youtu.be/LKiS_sHjpdc)
 
+Method
+* [Human Centered Design to drive the development of baseline health facility data with Healthsites](https://www.missingmaps.org/blog/2020/05/29/a-year-of-blogs/)
 
 ## User stories
 
@@ -51,7 +53,7 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As a emergency care specialist I want to make use of an ultrasound to correctly diagnose a condition so that the patient can be referred correctly for the appropriate care
 
 
-[Human Centered Design to drive the development of baseline health facility data with Healthsites](https://www.missingmaps.org/blog/2020/05/29/a-year-of-blogs/)
+
 
 ### Emergency health attributes
 
