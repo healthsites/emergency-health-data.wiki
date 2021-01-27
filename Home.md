@@ -18,6 +18,9 @@ Healthsites interprets Open development in a number of ways.
 * We invite specialists to share user stories, participatory video that communicate emergency health needs in parts of the world where service is poor.
 * We invite National statistics offices to work with us in the open to share baseline data.
 
+* [Building baseline health facility data with healthsites.io and OpenStreetMap (Slide deck)](https://docs.google.com/presentation/d/1SzLQb8BQItQ3TdmSSopHtrp72rF94yqA44_OTfNyHbI/edit?usp=sharing)
+* [Building baseline health facility data with healthsites.io and OpenStreetMap (Youtube) ](https://youtu.be/LKiS_sHjpdc)
+
 
 ## User stories
 
