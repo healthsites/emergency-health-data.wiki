@@ -1,6 +1,6 @@
 # Emergency Health data
 
-Our objective is to improve the quality of Emergency health data in OpenStreetMap. With input from domain experts we will define user stories that describe the need for emergency care data. We will use a set structure for the user story definition. 
+Improve the quality of Emergency health data in OpenStreetMap. Define user stories that describe the need for emergency care data. 
 
 ## Objectives
 
