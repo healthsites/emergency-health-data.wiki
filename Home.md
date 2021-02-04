@@ -1,6 +1,10 @@
 # Emergency Health data
 
-Improve the quality of Emergency health data in OpenStreetMap. Define user stories that describe the need for emergency care data > Identifying priority baseline health attributes. 
+Improve the quality of Emergency health data in OpenStreetMap. 
+
+1. Define user stories that describe the need for emergency care data  
+1. Identifying priority baseline health attributes.
+1. Run campaigns to improve the data 
 
 ## Objectives
 
@@ -18,7 +22,7 @@ Healthsites interprets Open development in a number of ways.
 * We invite specialists to share user stories, participatory video that communicate emergency health needs in parts of the world where service is poor.
 * We invite National statistics offices to work with us in the open to share baseline data.
 
-[Contact us](https://healthsites.io/contact/)
+[Contact us to share user stories, data or run a campaign](https://healthsites.io/contact/)
 
 Presentations
 
