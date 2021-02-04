@@ -42,6 +42,8 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As an epidemiologist I want to know the **number of hospital beds** at a health facility so that I can **assess the capacity to manage a disease outbreak event**
 1. As an epidemiologist I want to identify the presence of a COVID19-TEST-Facility in my facility so that people can find me and do the test. (this tag is not yet available in OSM)
 
+[backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3AEpidemiologist)
+
 ### Maternity care
 
 1. As a pregnant mom I would like to know if a facility has a well staffed **operating theatre** should I need a C-section. 
@@ -49,12 +51,14 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has** NICU or neonatal unit or  Providers skilled in emergency obstetric and newborn care (EmONC)** so that I can give my baby the best care possible. 
 1. As a pregnant mom preparing for birth I would like to visit a facility with an **ultrasound** so that I can give my baby the best care possible.
 
+[backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22women+and+girls%22)
+
 ### Road accidents and other emergencies
 
 1. As a citizen responding to a road accident I want to know where the nearest emergency facility is so that I can take the person I’m helping to the right facility
 1. As a emergency care specialist I want to make use of an ultrasound to correctly diagnose a condition so that the patient can be referred correctly for the appropriate care
 
-
+[backlog](https://github.com/healthsites/emergency-health-data/labels/Emergency%20care%20facility)
 
 
 ### Emergency health attributes
