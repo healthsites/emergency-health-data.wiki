@@ -1,6 +1,6 @@
 # Emergency Health data
 
-Improve the quality of Emergency health data in OpenStreetMap. Define user stories that describe the need for emergency care data. 
+Improve the quality of Emergency health data in OpenStreetMap. Define user stories that describe the need for emergency care data > Identifying priority baseline health attributes. 
 
 ## Objectives
 
