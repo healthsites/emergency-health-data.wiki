@@ -3,7 +3,7 @@
 Improve the quality of Emergency health data in OpenStreetMap. 
 
 1. Define user stories that describe the need for emergency care data  
-1. Identifying priority baseline health attributes.
+1. Identifying priority baseline health attributes. (If they are currently not supported in OSM please indicate this. NOT currently supported)
 1. Run campaigns to improve the data 
 
 ## Objectives
