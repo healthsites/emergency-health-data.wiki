@@ -48,7 +48,7 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 [backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3AEpidemiologist)
 
-### Maternity care
+### Pregnant mom
 
 1. As a pregnant mom I would like to know if a facility has a well staffed **operating theatre** should I need a C-section. 
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has **Paediatric surgery** so that I can give my baby the best care possible.
@@ -57,7 +57,7 @@ Example: As a < type of user >, I want < some goal including health facility att
 
 [backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22women+and+girls%22)
 
-### Road accidents and other emergencies
+### Road accident victim
 
 1. As a citizen responding to a road accident I want to know where the nearest emergency facility is so that I can take the person I’m helping to the right facility
 1. As a emergency care specialist I want to make use of an ultrasound to correctly diagnose a condition so that the patient can be referred correctly for the appropriate care
