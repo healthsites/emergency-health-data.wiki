@@ -54,6 +54,7 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has **Paediatric surgery** so that I can give my baby the best care possible.
 1. As a mother with a newborn baby that has health issues I would like to know if a facility has** NICU or neonatal unit or  Providers skilled in emergency obstetric and newborn care (EmONC)** so that I can give my baby the best care possible. 
 1. As a pregnant mom preparing for birth I would like to visit a facility with an **ultrasound** so that I can give my baby the best care possible.
+1. As a pregnant mom, I want to know how long it would take me to get to the nearest emergency obstetric care facility, so that me and my unborn child have access to emergency care when needed.
 
 [backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3A%22women+and+girls%22)
 
