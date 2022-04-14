@@ -82,6 +82,7 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 * Imaging equipment - healthcare:speciality=diagnostic_radiology 
 * Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
 * Electricity type - electricity=grid, generator, solar, other, none
+* healthcare:equipment ultrasound
 
 
 
