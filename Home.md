@@ -6,6 +6,9 @@ Improve the quality of Emergency health data in OpenStreetMap.
 1. Identifying priority baseline health attributes. (If they are currently not supported in OSM please indicate this. NOT currently supported)
 1. Run campaigns to improve the data 
 
+# Saint Louis campaign
+https://healthsites.akuko.io/post/d14d7cd6-0614-426d-b0af-7b8ba8f11c58
+
 ## Objectives
 
 * Accurate emergency health facility data
