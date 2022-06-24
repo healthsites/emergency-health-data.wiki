@@ -7,7 +7,13 @@ Improve the quality of Emergency health data in OpenStreetMap.
 1. Run campaigns to improve the data 
 
 # Saint Louis campaign
-https://healthsites.akuko.io/post/d14d7cd6-0614-426d-b0af-7b8ba8f11c58
+
+Healthsites  - Emergency health data validation campaign
+Date: 01/01/22 - 30/03/22
+Location: Medical District of Saint Louis - Senegal
+Project: COVIDaction Vaccine Data Co-Lab
+
+[Blog](https://healthsites.akuko.io/post/d14d7cd6-0614-426d-b0af-7b8ba8f11c58)
 
 ## Objectives
 
