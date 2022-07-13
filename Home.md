@@ -92,6 +92,7 @@ https://wiki.openstreetmap.org/wiki/Global_Healthsites_Mapping_Project#Complete
 * Diagnostics available - healthcare:speciality=diagnostic_radiology, MRI, Ultrasound, X-ray, MRI/CT-scans, Microscopy, Basic haematology analyses, Serology (ELISA), Molecular detection
 * Electricity type - electricity=grid, generator, solar, other, none
 * healthcare:equipment ultrasound
+* Emergency = yes, no
 
 
 
@@ -103,6 +104,7 @@ Beds | *<number of beds> | Indicates the number of beds in a hotel or hospital
 staff_count:doctors | * | Indicates the number of Doctors at a hospital
 staff_count:nurses | * | Indicates the number of Nurses at a hospital
 Electricity type | grid, generator, solar, other, none | Used to indicate the source of the power generated
+Emergency | yes, no | This key describes various emergency services
 
 ### Emergency health attributes (DRAFT)
 
