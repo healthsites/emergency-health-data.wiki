@@ -29,7 +29,7 @@ Healthsites interprets Open development in a number of ways.
 
 * We invite stakeholders in the health cluster to share baseline health facility under an open data license.
 * We invite specialists to share user stories, participatory video that communicate emergency health needs in parts of the world where service is poor.
-* We invite National statistics offices to work with us in the open to share baseline data.
+* We invite National statistics offices to work with us in measuring the improvement of health outcomes.
 
 [Contact us to share user stories, data or run a campaign](https://healthsites.io/contact/)
 
