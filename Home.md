@@ -31,7 +31,7 @@ Healthsites interprets Open development in a number of ways.
 * We invite specialists to share user stories, participatory video that communicate emergency health needs in parts of the world where service is poor.
 * We invite National statistics offices to work with us in measuring the improvement of health outcomes.
 
-[Contact us to share user stories, data or run a campaign](https://healthsites.io/contact/)
+[Contact us to share user stories, data or run a campaign](https://healthsites.io/contact)
 
 Presentations
 
