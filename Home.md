@@ -24,6 +24,8 @@ Improve the quality of Emergency health data in OpenStreetMap.
 
 [Maternal Mortality in Sierra Leone](https://vimeo.com/48075598) - A short video that presents the challenge being faced as well as the personas we are thinking about.
 
+![sierra-leone-maternal-services-human-right](https://user-images.githubusercontent.com/38838/210539940-e43e69f7-3950-443d-ae88-b1385e924126.png)
+
 ## Open development
 Healthsites interprets Open development in a number of ways.
 
