@@ -4,7 +4,7 @@ Improve the quality of Emergency health data in OpenStreetMap.
 
 1. Define [user stories](https://github.com/healthsites/emergency-health-data/issues) that describe the need for emergency care data  
 1. Identifying priority baseline health attributes. 
-1. Run campaigns to improve the data 
+1. Run campaigns to improve the data [Get in contact to support/start a campaign](https://healthsites.io/contact)
 
 # Saint Louis campaign
 
