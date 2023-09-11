@@ -3,7 +3,7 @@
 
 The [healthsites.io](http://healthsites.io/) Digital Public Good has been working with OpenStreetmap Senegal since 2017. We have established data collaborative focused on health facility data that lives in OpenStreetMap.
 
-https://user-images.githubusercontent.com/38838/266967809-5a0e47a5-2ccf-4e80-94b3-b8eb106ff007.jpg
+![OSM-Senegal-datacollab](https://github.com/healthsites/emergency-health-data/assets/38838/5a0e47a5-2ccf-4e80-94b3-b8eb106ff007)
 
 The collaborative is a semi-formal network that identifies and shares geospatial data on health to OpenStreetMap. It works to identify gaps and barriers to sharing, defines methodologies and data models for sharing and supports stakeholders with sharing and the use of data especially for decision-making. Crucially, the collaborative saves validated data to OpenStreetMap which means that successive projects are able to benefit from the work even when programs end.
 
