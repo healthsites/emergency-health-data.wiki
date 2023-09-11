@@ -19,6 +19,8 @@ Questions:
 1. How can OpenStreetMap data and open statistical methods empower communities to collaborate with MoH and address SDG 3.8.1 indicators?
 1. What is the business case for sharing baseline health facility data, and how does it impact health outcomes and emergency response?
 
+![Intrahealth-PATH-OCHA-Swiss-TPH-1](https://github.com/healthsites/emergency-health-data/assets/38838/3c828e92-924d-4df6-b5da-196d1b1cd087)
+
 # Research Methods and Approach:
 The campaign employs a multidisciplinary approach including:
 
