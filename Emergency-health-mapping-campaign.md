@@ -48,3 +48,7 @@ The OpenStreetMap based approach supports a collaborative effort, fostering tran
 
 # Conclusion:
 The healthsites.io Emergency Health mapping campaign illuminates the potential of collaborative mapping and open data initiatives in bridging the gap between communities and Ministries of Health. The symbiotic relationship between a local OpenStreetMap chapter and health authorities can lead to improved health data accuracy, empowered communities, and enhanced health outcomes. By fostering open development and open science principles, this research contributes to the advancement of SDGs, resilient healthcare systems, and equitable health coverage.
+
+Support a campaign today:
+* [Donate](https://www.gofundme.com/f/senegalese-health-facility-data-collaborative)
+* [Find out more](https://healthsites.io/contact)
