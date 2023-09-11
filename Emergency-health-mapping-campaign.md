@@ -1,7 +1,9 @@
 # Building a baseline of health facility data with OpenStreetMap
-**This research examines the collaboration between a local OpenStreetMap chapter and health authorities to improve health facility data accuracy. By utilizing open data and statistical methods, communities can empower Ministries of Health, address SDG indicators, and enhance emergency response.**
+**This campaign supports collaboration between local OpenStreetMap chapters and health authorities to improve health facility data accuracy. By utilizing open data and statistical methods, communities can empower Ministries of Health, address SDG indicators, and enhance emergency response.**
 
 The [healthsites.io](http://healthsites.io/) Digital Public Good has been working with OpenStreetmap Senegal since 2017. We have established data collaborative focused on health facility data that lives in OpenStreetMap.
+
+https://user-images.githubusercontent.com/38838/266967809-5a0e47a5-2ccf-4e80-94b3-b8eb106ff007.jpg
 
 The collaborative is a semi-formal network that identifies and shares geospatial data on health to OpenStreetMap. It works to identify gaps and barriers to sharing, defines methodologies and data models for sharing and supports stakeholders with sharing and the use of data especially for decision-making. Crucially, the collaborative saves validated data to OpenStreetMap which means that successive projects are able to benefit from the work even when programs end.
 
