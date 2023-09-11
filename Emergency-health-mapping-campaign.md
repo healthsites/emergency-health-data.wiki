@@ -25,7 +25,9 @@ Questions:
 The campaign employs a multidisciplinary approach including:
 
 ## Human-Centered Design: 
-Human-centered design workshops ensure that the collaboration between communities and health authorities is rooted in the needs and perspectives of all stakeholders. This approach encourages active participation, transparency, and inclusivity in the collaborative process.
+
+
+|Human-centered design workshops ensure that the collaboration between communities and health authorities is rooted in the needs and perspectives of all stakeholders. This approach encourages active participation, transparency, and inclusivity in the collaborative process.|![51889503583_ec63793cae_o](https://github.com/healthsites/emergency-health-data/assets/38838/6f659c6a-df78-4851-809e-4a159d95f021)
 
 ## Data Audit and Reconciliation: 
 A thorough data audit is undertaken to evaluate the accuracy and comprehensiveness of health facility data. This stage highlights prevailing gaps and obstacles that require resolution for productive collaboration. Employing an R building block of reusable code streamlines the process of enhancing health facility location data by juxtaposing and amalgamating information from diverse sources. By comparing datasets, this approach harmonizes naming conventions across Communities of Users and Stakeholders (COUS), Department of Public Health and Statistics (DPRS), and OpenStreetMap, fostering data consistency and collaborative efficiency.
