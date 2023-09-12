@@ -19,7 +19,6 @@ Questions:
 1. How can OpenStreetMap data and open statistical methods empower communities to collaborate with MoH and address SDG 3.8.1 indicators?
 1. What is the business case for sharing baseline health facility data, and how does it impact health outcomes and emergency response?
 
-![Intrahealth-PATH-OCHA-Swiss-TPH-1](https://github.com/healthsites/emergency-health-data/assets/38838/3c828e92-924d-4df6-b5da-196d1b1cd087)
 
 # Research Methods and Approach:
 The campaign employs a multidisciplinary approach including:
@@ -28,6 +27,9 @@ The campaign employs a multidisciplinary approach including:
 
 
 Human-centered design workshops ensure that the collaboration between communities and health authorities is rooted in the needs and perspectives of all stakeholders. This approach encourages active participation, transparency, and inclusivity in the collaborative process.
+
+![saint-louis-user-stories1](https://github.com/healthsites/emergency-health-data/assets/38838/8305aac0-b873-45c3-9a9b-32dd85277ae7)
+
 
 ## Data Audit and Reconciliation: 
 A thorough data audit is undertaken to evaluate the accuracy and comprehensiveness of health facility data. This stage highlights prevailing gaps and obstacles that require resolution for productive collaboration. Employing an R building block of reusable code streamlines the process of enhancing health facility location data by juxtaposing and amalgamating information from diverse sources. By comparing datasets, this approach harmonizes naming conventions across Communities of Users and Stakeholders (COUS), Department of Public Health and Statistics (DPRS), and OpenStreetMap, fostering data consistency and collaborative efficiency.
