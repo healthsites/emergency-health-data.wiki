@@ -34,7 +34,8 @@ Human-centered design workshops ensure that the collaboration between communitie
 ## Data Audit and Reconciliation: 
 A thorough data audit is undertaken to evaluate the accuracy and comprehensiveness of health facility data. This stage highlights prevailing gaps and obstacles that require resolution for productive collaboration. Employing an [R building block of reusable code](https://github.com/afrimapr/senegal-healthsites-2022/blob/main/senegal-healthsites-compare.pdf) streamlines the process of enhancing health facility location data by juxtaposing and amalgamating information from diverse sources. By comparing datasets, this approach harmonizes naming conventions across Communities of Users and Stakeholders (COUS), Department of Public Health and Statistics (DPRS), and OpenStreetMap, fostering data consistency and collaborative efficiency.
 
-![51890071490_e631045bda_o (1)](https://github.com/healthsites/emergency-health-data/assets/38838/86119bdf-0e8e-44e3-96d7-d1bd8ba782a4)
+![OSM-NSO-MoH](https://github.com/healthsites/emergency-health-data/assets/38838/108402e2-5164-441e-a6eb-d6f240d320f5)
+
 
 ## Field Validation: 
 Rigorous field validation is carried out to verify the accuracy of health facility data on the ground. This involves on-site assessments, interviews, and data cross-referencing to ensure the reliability of the information.
