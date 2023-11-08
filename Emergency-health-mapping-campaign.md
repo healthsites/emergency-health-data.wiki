@@ -23,7 +23,13 @@ Questions:
 # Research Methods and Approach:
 The campaign employs a multidisciplinary approach including:
 
-## Human-Centered Design: 
+
+* Human-Centered Design workshop
+* Data Audit and Reconciliation
+* Geospatial workshop
+* Field Validation
+
+## Human-Centered Design workshop: 
 
 
 Human-centered design workshops ensure that the collaboration between communities and health authorities is rooted in the needs and perspectives of all stakeholders. This approach encourages active participation, transparency, and inclusivity in the collaborative process.
@@ -36,7 +42,7 @@ A thorough data audit is undertaken to evaluate the accuracy and comprehensivene
 
 ![OSM-NSO-MoH](https://github.com/healthsites/emergency-health-data/assets/38838/108402e2-5164-441e-a6eb-d6f240d320f5)
 
-## Geospatial workshop
+## Geospatial workshop:
 
 We focus on three areas to develop local skills for primary data collection, data management, data visualization and data analysis:
  
@@ -45,8 +51,6 @@ OpenStreetMap (OSM) mapping: Introduction to the process by which new features a
 General QGIS: Training on how to work with geospatial data in the free, open source QGIS (https://qgis.org) desktop GIS application. Participants will learn how to extract the data they have collected in OSM to their local machines and then perform analysis on this data to obtain insights into the state of health facility data. Key workflows for generating custom maps and reports based on their analysis results.
 
 Information products: Follow on from the QGIS training to focus on how to develop information projects, starting from question formulation, data preparation through to analysis and production of reports.
-
-
 
 ## Field Validation: 
 Rigorous field validation is carried out to verify the accuracy of health facility data on the ground. This involves on-site assessments, interviews, and data cross-referencing to ensure the reliability of the information.
