@@ -56,6 +56,8 @@ Rigorous field validation is carried out to verify the accuracy of health facili
 ## Data Sharing to OpenStreetMap: 
 The validated health facility data is [shared to the OpenStreetMap platform](https://www.openstreetmap.org/node/9989554731), a widely used open mapping tool. This enables real-time access to accurate data by various stakeholders and supports evidence-based decision-making.
 
+![Screenshot from 2023-11-08 15-22-13](https://github.com/healthsites/emergency-health-data/assets/38838/91dcbcc0-4890-4929-adea-d1829d91373b)
+
 # Key Messages:
 The approach underscores the importance of open development and open science principles in fostering effective collaborations. It emphasizes the following key messages:
 
