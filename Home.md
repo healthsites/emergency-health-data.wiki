@@ -28,6 +28,8 @@ Improve the quality of Emergency health data in OpenStreetMap.
 
 [No Woman Should Die Giving Birth: Maternal Mortality in Sierra Leone](https://youtube.com/watch?v=oHjwc4a57Vo&si=EnSIkaIECMiOmarE)
 
+[Developing a data validation method with OpenStreetMap Senegal and the Ministry of Health](https://youtu.be/L1L8mBiQOao?si=2ibHvgdSjnm1XC-i)
+
 ## Open development
 Healthsites interprets Open development in a number of ways.
 
