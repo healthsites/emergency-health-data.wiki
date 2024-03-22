@@ -81,3 +81,7 @@ Support a campaign today:
 * [Donate](https://www.gofundme.com/f/senegalese-health-facility-data-collaborative)
 * [Find out more](https://healthsites.io/contact)
 * [Saint Louis, Senegal - Emergency Health Data Validation blog](https://healthsites.akuko.io/post/d14d7cd6-0614-426d-b0af-7b8ba8f11c58)
+
+# Paper
+[Developing a data validation method with OpenStreetMap Senegal and the Ministry of Health in support of accurate health facility data](
+https://zenodo.org/records/10443334)
