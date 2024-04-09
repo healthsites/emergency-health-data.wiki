@@ -1,4 +1,8 @@
 # Building a baseline of health facility data with OpenStreetMap
+
+![healthsites-state-of-the-map-antwerp](https://github.com/healthsites/emergency-health-data/assets/38838/bd030ebd-924c-47e2-abb4-20284314a3fb)
+[Developing a data validation method with OpenStreetMap Senegal and the Ministry of Health](https://youtu.be/L1L8mBiQOao?si=VVSfwb0L5PDElCxd)
+
 **This campaign supports collaboration between local OpenStreetMap chapters and health authorities to improve health facility data accuracy. By utilizing open data and statistical methods, communities can empower Ministries of Health, address SDG indicators, and enhance emergency response.**
 
 The [healthsites.io](http://healthsites.io/) Digital Public Good has been working with OpenStreetmap Senegal since 2017. We have established data collaborative focused on health facility data that lives in OpenStreetMap.
