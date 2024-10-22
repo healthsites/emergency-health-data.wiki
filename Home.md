@@ -61,6 +61,22 @@ Example: As a < type of user >, I want < some goal including health facility att
 1. As an epidemiologist I want to know the **number of hospital beds** at a health facility so that I can **assess the capacity to manage a disease outbreak event**
 1. As an epidemiologist I want to identify the presence of a COVID19-TEST-Facility in my facility so that people can find me and do the test. (this tag is not yet available in OSM)
 
+Epidemiologist - Electricity-focused User Stories
+Electricity Type and Availability
+1. As an epidemiologist, I want to know the electricity type (grid, generator, solar, other, none) at a health facility so that I can plan my interventions during a disease outbreak event.
+
+Electricity Reliability
+1. As an epidemiologist, I want to know how reliable the electricity supply is at a health facility (e.g., frequency of outages) so that I can anticipate challenges for diagnostic equipment and patient care during a disease outbreak.
+
+Backup Power Sources
+1. As an epidemiologist, I want to know if a health facility has backup power sources (e.g., generators or solar panels) so that I can ensure uninterrupted care during critical times, especially in intensive care or for ventilator-dependent patients.
+
+Power Requirements for Cold Storage
+1. As an epidemiologist, I want to know if a health facility has electricity to support cold storage facilities so that I can ensure the safe storage of vaccines and other temperature-sensitive medical supplies during a disease outbreak.
+
+Electricity for Medical Devices
+1. As an epidemiologist, I want to know if the health facility has sufficient electricity to power essential medical devices (e.g., diagnostic machines, ventilators) so that I can assess the readiness of the facility to handle severe disease cases.
+
 [backlog](https://github.com/healthsites/emergency-health-data/issues?q=is%3Aissue+is%3Aopen+label%3AEpidemiologist)
 
 ### Pregnant mom
