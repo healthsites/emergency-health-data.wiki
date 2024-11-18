@@ -29,10 +29,7 @@ Questions:
 The campaign employs a multidisciplinary approach including:
 
 
-* Human-Centered Design workshop
-* Data Audit and Reconciliation
-* Geospatial workshop
-* Field Validation
+![Emergency-health-mapping-campaign-process-flow](https://github.com/user-attachments/assets/d37e4efe-6f05-4a1d-b669-7452f9199ef3)
 
 ## Human-Centered Design workshop: 
 
