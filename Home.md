@@ -160,6 +160,6 @@ Emergency | yes, no | This key describes various emergency services
 
 # Useful links
 
-* [A rapid and reproducible picture of open access health facility data in Africa to support the COVID-19 response [version 1; peer review: awaiting peer review]](https://wellcomeopenresearch.org/articles/5-157/v1)
+* [A reproducible picture of open access health facility data in Africa and R tools to support improvement](https://wellcomeopenresearch.org/articles/5-157/v2)
 * [Health Resources and Services Availability Monitoring System (HeRAMS)](https://www.who.int/initiatives/herams)
 
