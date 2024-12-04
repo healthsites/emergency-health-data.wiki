@@ -37,7 +37,7 @@ The user stories above tell us the following baseline health facility attributes
 | No |	healthcare |	doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center	| A key to tag all places that provide healthcare (are part of the healthcare sector) |
 | No |	healthcare:speciality |	biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology	| A key to detail the special services provided by a healthcare facility. To be used in conjunction with the ‘healthcare=*’ tag. For example ‘healthcare=laboratory’, and ‘healthcare:speciality=blood_check’ |
 | No |	operational_status |	operational, non_operational, unknown	| Used to document an observation of the current functional status of a mapped feature |
-| No |	healthcare:equipment|	ultrasound, mri, x_ray, dialysis, operating_theater, laboratory, imaging_equipment, intensive_care_unit, emergency_department	| Indicates what type of speciality medical equipment is available at the health facility |
+| No |	healthcare:equipment |	ultrasound, mri, x_ray, dialysis, operating_theater, laboratory, imaging_equipment, intensive_care_unit, emergency_department	| Indicates what type of speciality medical equipment is available at the health facility |
 | No |	emergency |	yes, no	| This key describes various emergency services |
 
 Open data policy development
