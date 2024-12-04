@@ -1,4 +1,4 @@
-Gathering an open, global dataset for healthcare data is something that healthsites.io is passionate about. Deciding how and what to gather for such a global dataset is a challenge. There are many stakeholders and many aspects of a given facility that could be collected. Healthsites is embarking on this with a user centered design approach. Our goal is to build a platform that collates data that is relevant to the questions that healthcare facility users need answered. In this article we concentrate on Human Centered Design and how it will help us to build a platform that meets the needs of the people using it.
+Healthsites.io is dedicated to creating an open, global healthcare dataset. Determining what to include and how to gather it is a challenge, given the many stakeholders and diverse data needs. By adopting a user-centered design approach, we aim to build a platform that addresses the key questions healthcare facility users face. This page describes how Human-Centered Design guides our efforts to map and validate health facility data.
 
 ## What is user Human Centered Design?
 
