@@ -40,7 +40,7 @@ Human-centered design workshops ensure that the collaboration between communitie
 
 The HCD workshop is a transformative step in healthsites.io’s validation process. It brings diverse personas together to co-create user stories that drive targeted data validation, enriched datasets, and advanced data science. This approach enables the Ministry of Health to harness the spatial data infrastructure of OpenStreetMap and a community of practice to help maintain health facility data quality.
 
-Read more..
+[Read more..](https://github.com/healthsites/emergency-health-data/wiki/Driving-the-data-validation-process-through-Emergency-health-user-stories.)
 
 ## Data Audit and Reconciliation: 
 A thorough data audit is undertaken to evaluate the accuracy and comprehensiveness of health facility data. This stage highlights prevailing gaps and obstacles that require resolution for productive collaboration. Employing an [R building block of reusable code](https://github.com/afrimapr/senegal-healthsites-2022/blob/main/senegal-healthsites-compare.pdf) streamlines the process of enhancing health facility location data by juxtaposing and amalgamating information from diverse sources. By comparing datasets, this approach harmonizes naming conventions across Communities of Users and Stakeholders (COUS), Department of Public Health and Statistics (DPRS), and OpenStreetMap, fostering data consistency and collaborative efficiency.
