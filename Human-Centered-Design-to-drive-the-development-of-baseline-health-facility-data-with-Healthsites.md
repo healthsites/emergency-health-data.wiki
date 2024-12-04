@@ -28,4 +28,32 @@ Ministry of Health data administrator |	how long it takes citizens to get to hea
 Ministry of Health data administrator| know the geographic coordinates of health facilities |	perform a spatial analysis |
 PATH health data administrator |	know where the operational clinics are |	plan a vaccination rollout campaign |
 
+In 2018 the Healthsites project decided to switch to a data model built almost entirely upon the OpenStreetMap.org (OSM) platform. As well as leveraging the power of the world’s most amazing open data project, this approach also introduces constraints in the design of our platform and how we can mobilise data to meet the needs of our users that emerge through their stories. The constraints are the normative guidelines that the OSM project places on the capture of data for any feature (healthcare or otherwise). For example, it is difficult to introduce new concepts on the platform which is shy of ‘concept proliferation’, and considerable effort needs to be made to understand the existing concepts within the OSM tagging system. So, to meet the needs of people interested in healthcare data, we need to ‘map’ concepts. Taking the ‘what’ column from the above table, we can identify which attributes in the Healthsites schema are the most important to focus on.
 
+The user stories above tell us the following baseline health facility attributes are important:
+
+| No |	Key |	Value	| Description |
+| No |	amenity |	clinic, doctors, hospital, dentist, pharmacy	| For describing useful and important facilities for visitors and residents |
+| No |	healthcare |	doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center	| A key to tag all places that provide healthcare (are part of the healthcare sector) |
+| No |	healthcare:speciality |	biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology	| A key to detail the special services provided by a healthcare facility. To be used in conjunction with the ‘healthcare=*’ tag. For example ‘healthcare=laboratory’, and ‘healthcare:speciality=blood_check’ |
+| No |	operational_status |	operational, non_operational, unknown	| Used to document an observation of the current functional status of a mapped feature |
+| No |	healthcare:equipment|	ultrasound, mri, x_ray, dialysis, operating_theater, laboratory, imaging_equipment, intensive_care_unit, emergency_department	| Indicates what type of speciality medical equipment is available at the health facility |
+| No |	emergency |	yes, no	| This key describes various emergency services |
+
+Open data policy development
+In this context stakeholders in the health cluster can define open data policies that support these user stories and improve base line health facility data.
+
+In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics’ held at the Wellcome Trust between 20-22 March 2019 the following recommendations were established:
+
+Cross functional teams need to be part of the conversation and include field staff
+Lack of a labour market to retain trained staff is a significant threat to sustainability
+Countries require the data infrastructure, human resources and computational capacity to predict and model both climate risks and mitigation strategies
+Timely, standardised, shared data
+Improved focus on ‘climate induced humanitarian emergencies’
+You can read more about the workshops findings here [A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and)
+
+The COVID-19 pandemic is generating new user stories. These need to be understood and communicated.
+
+As both TB and COVID-19 share similar clinical presentation (cough, fever, shortness of breath etc.) and are transmitted through respiratory droplets and aerosols, a combined strategy needs to be applied. This would utilise resources effectively while providing both short term and long term benefits. - [Impact of COVID-19 intervention on TB testing in South Africa.](https://www.nicd.ac.za/wp-content/uploads/2020/05/Impact-of-Covid-19-interventions-on-TB-testing-in-South-Africa-10-May-2020.pdf)
+
+[make contact](https://healthsites.io/contact/) and help define user stories that drive the development of baseline health facility data where it is needed most.
