@@ -61,4 +61,4 @@ The COVID-19 pandemic is generating new user stories. These need to be understoo
 
 As both TB and COVID-19 share similar clinical presentation (cough, fever, shortness of breath etc.) and are transmitted through respiratory droplets and aerosols, a combined strategy needs to be applied. This would utilise resources effectively while providing both short term and long term benefits. - [Impact of COVID-19 intervention on TB testing in South Africa.](https://www.nicd.ac.za/wp-content/uploads/2020/05/Impact-of-Covid-19-interventions-on-TB-testing-in-South-Africa-10-May-2020.pdf)
 
-[make contact](https://healthsites.io/contact/) and help define user stories that drive the development of baseline health facility data where it is needed most.
+[Make contact](https://healthsites.io/contact/) and help define user stories that drive the development of baseline health facility data where it is needed most.
