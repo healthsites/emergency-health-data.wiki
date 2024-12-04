@@ -2,18 +2,18 @@ Gathering an open, global dataset for healthcare data is something that healthsi
 
 We want you to share user stories.
 
-What is user Human Centered Design?
+## What is user Human Centered Design?
 
 A Human Centered Design approach to design drives the requirements and functionality of a platform based on the direct needs expressed by its users. We can express these needs in simple sentences that share a common structure :
 
-As a <……….> I would like to <……….> so that I can <……….>
+# As a <……….> I would like to <……….> so that I can <……….>
 Let’s look at some tangible examples, one from chatting with an expectant mother and one from a conversation with a civil servant working for a health ministry:
 
-1. As a pregnant mom expecting twins I would like to know where the nearest emergency care facility is so that I can plan for potential complications during childbirth.
-1. As a pregnant mom I would like to know where the nearest birthing center is so that I can plan for the birth of my child.
-1. As a ministry of health data administrator, I want to know how long it takes citizens to get to health facilities so that I can optimize access to health care.
-1. As a ministry of health data administrator, I want to know the geographic coordinates of health facilities so that I can perform a spatial analysis.
-1. As a PATH health data administrator, I want to know where the operational clinics are so that I can plan a vaccination rollout campaign.
+1. As a pregnant mom expecting twins I would like to know where the nearest **emergency care facility** is so that I can plan for potential complications during childbirth.
+1. As a pregnant mom I would like to know where the **nearest birthing center** is so that I can plan for the birth of my child.
+1. As a ministry of health data administrator, I want to know **how long it takes citizens** to get to health facilities so that I can optimize access to health care.
+1. As a ministry of health data administrator, I want to know the **geographic coordinates** of health facilities so that I can perform a spatial analysis.
+1. As a PATH health data administrator, I want to know where the** operational **clinics are so that I can plan a vaccination rollout campaign.
 
 Collating these stories from users of the platform for different persona’s in the healthcare environment provides us with an understanding of what problems need to be solved and what data are needed to solve them.
 
@@ -41,7 +41,8 @@ The user stories above tell us the following baseline health facility attributes
 | No |	healthcare:equipment |	ultrasound, mri, x_ray, dialysis, operating_theater, laboratory, imaging_equipment, intensive_care_unit, emergency_department	| Indicates what type of speciality medical equipment is available at the health facility |
 | No |	emergency |	yes, no	| This key describes various emergency services |
 
-Open data policy development
+# Open data policy development
+
 In this context stakeholders in the health cluster can define open data policies that support these user stories and improve base line health facility data.
 
 In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Humanitarian Data Collection and Analytics’ held at the Wellcome Trust between 20-22 March 2019 the following recommendations were established:
