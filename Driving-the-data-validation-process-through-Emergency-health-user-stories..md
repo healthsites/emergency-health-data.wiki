@@ -1,6 +1,6 @@
 Healthsites.io is dedicated to improving health facility data quality. This page describes how Human-Centered Design guides our efforts to map and validate health facility data.
 
-## What is user Human Centered Design?
+# What is user Human Centered Design?
 
 A Human Centered Design approach to design drives the requirements and functionality of a platform based on the direct needs expressed by its users. We can express these needs in simple sentences that share a common structure :
 
@@ -18,7 +18,7 @@ Let’s look at some tangible examples, one from chatting with an expectant moth
 
 Collating these stories from users of the platform for different persona’s in the healthcare environment provides us with an understanding of what problems need to be solved and what data are needed to solve them.
 
-Deconstructing the user stories
+## Deconstructing the user stories
 When we deconstruct user stories, we can understand what kind of information is needed to support the story. Taking our examples above we can see:
 
 | Who	| What	| Why |
@@ -56,6 +56,9 @@ In a three day workshop ‘ Developing a Strategic Agenda around Outbreak and Hu
 * Improved focus on ‘climate induced humanitarian emergencies’
 
 You can read more about the workshops findings here [A joint way forward in developing tools, methods, training and dissemination with a consortium of global partners](https://www.tephinet.org/workshop-on-%E2%80%9Cdeveloping-a-strategic-agenda-around-outbreak-and-humanitarian-data-collection-and)
+
+# The Global Field Epidemiology Roadmap
+The [Global Field Epidemiology Roadmap](https://www.tephinet.org/node/12920) finalized in February 2019 at the World Health Organization (WHO) headquarters in Geneva.
 
 The COVID-19 pandemic is generating new user stories. These need to be understood and communicated.
 
