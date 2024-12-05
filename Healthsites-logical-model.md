@@ -1,4 +1,5 @@
 | Inputs | Outputs | Outcomes | Impact | 
+| ------------- | ------------- | ------------- | ------------- | 
 | Investment from project partners. |Emergency health mapping campaigns | A community of stakeholders interested in health facility data | mproved data quality in support of decision making |
 | Working group input | Identify a national Network of trusted validators and Data Stewards | A Social license in support of data re-use and quality | Improved emergency health outcomes |
 | ------------- | Data Governance policy development  | Improved data quality measured through a LVI  | ------------- |
