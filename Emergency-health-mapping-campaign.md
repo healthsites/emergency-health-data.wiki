@@ -4,7 +4,7 @@
 * [Developing a data validation method with OpenStreetMap Senegal and the Ministry of Health](https://youtu.be/L1L8mBiQOao?si=VVSfwb0L5PDElCxd)
 * [Campaign slides](https://docs.google.com/presentation/d/1hpfK2kZ1Z1B3Tk5XnEMfoPriNuMwBAN0-ne7yAzGugU/edit?usp=sharing)
 
-**This campaign supports collaboration between local OpenStreetMap chapters and health authorities to improve health facility data accuracy. By utilizing open data and statistical methods, communities can empower Ministries of Health, address SDG indicators, and enhance emergency response.**
+**This campaign supports collaboration between local OpenStreetMap chapters and health authorities to improve health facility data accuracy. Human-centered design workshops ensure that the collaboration between communities and health authorities is rooted in the needs and perspectives of all stakeholders. This approach encourages active participation, transparency, and inclusivity in the collaborative process. By utilizing open data and statistical methods, communities can empower Ministries of Health, address SDG indicators, and enhance emergency response.**
 
 The [healthsites.io](http://healthsites.io/) Digital Public Good has been working with OpenStreetmap Senegal since 2017. We have established data collaborative focused on health facility data that lives in OpenStreetMap.
 
