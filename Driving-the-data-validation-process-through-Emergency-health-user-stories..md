@@ -35,7 +35,7 @@ The user stories above tell us the following baseline health facility attributes
 
 | No |	Key |	Value	| Description |
 | -------------	| -------------	| ------------- |------------- |
-| No |	amenity |	clinic, doctors, hospital, dentist, pharmacy	| For describing useful and important facilities for visitors and residents |
+| No |	[amenity](https://wiki.openstreetmap.org/wiki/Key:amenity#Healthcare) |	clinic, doctors, hospital, dentist, pharmacy	| For describing useful and important facilities for visitors and residents |
 | No |	healthcare |	doctor, pharmacy, hospital, clinic, dentist, physiotherapist, alternative, laboratory, optometrist, rehabilitation, blood_donation, birthing_center	| A key to tag all places that provide healthcare (are part of the healthcare sector) |
 | No |	healthcare:speciality |	biology, blood_check, clinical_pathology, diagnostic_radiology, medical_physics, medical_engineering, radiology	| A key to detail the special services provided by a healthcare facility. To be used in conjunction with the ‘healthcare=*’ tag. For example ‘healthcare=laboratory’, and ‘healthcare:speciality=blood_check’ |
 | No |	operational_status |	operational, non_operational, unknown	| Used to document an observation of the current functional status of a mapped feature |
