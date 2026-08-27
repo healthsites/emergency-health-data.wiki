@@ -28,9 +28,12 @@ River corridor, border (north) to downstream (south):
 
 ## Related Datasets
 
+## Related Datasets
+
 | Dataset | Link |
 |---|---|
 | Nepal Healthsites (HDX mirror of healthsites.io) | https://data.humdata.org/dataset/nepal-healthsites |
+| HOTOSM Nepal Flood 2026 — Upstream dataset | https://huggingface.co/datasets/hotosm/nepal_flood_2026/tree/main/upperstream |
 
 ## API Access
 
